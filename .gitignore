@@ -1,0 +1,39 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Migraciones (opcional: comentar si quieres versionar migraciones)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Archivos estáticos recolectados
+staticfiles/
+static_root/
